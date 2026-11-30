@@ -194,6 +194,7 @@ export type RoutePath =
   | `/aljazeera/:language?/rss`
   | `/aljazeera/:language?/tag/:id`
   | `/allbrightlaw/`
+  | `/allenai/blog`
   | `/allpoetry/:order?`
   | `/ally/rail/:category?/:topic?`
   | `/alpinelinux/pkgs/:name/:routeParams?`
@@ -3279,6 +3280,8 @@ export type RoutePath =
   | `/sspu/jwc/:listId`
   | `/sspu/pe/:id?`
   | `/ssydt/article/:id?`
+  | `/stackoverflow/`
+  | `/stackoverflow/newsletter`
   | `/stanford/hazyresearch/blog`
   | `/startuplatte/:category?`
   | `/stbu/jsjxy`
